@@ -7,7 +7,6 @@ A menu-driven Python CLI application for viewing, adding, borrowing, and returni
 - **Repository:** https://github.com/sakthi1848/Library-Management-System
 - **Main Source File:** [library_system.py](https://github.com/sakthi1848/Library-Management-System/blob/main/library_system.py)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -47,5 +46,4 @@ python library_system.py
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
